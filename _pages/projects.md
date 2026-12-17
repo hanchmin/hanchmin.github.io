@@ -22,6 +22,35 @@ horizontal: true
   <h2 class="category">Ongoing</h2>
   <details open>
   <summary>
+    <i>Understanding Hallucination through the Training Dynamics of Transformers</i>
+  </summary>
+    <br>
+    <!--Image container start-->
+    <div class="project-image-container">
+        <img src="../assets/img/publication_preview/M2027ICLR.png" alt="Prediction confidence and attention to signal and nuance tokens during training" class="project-thumbnail">
+    </div>
+    <!--Image container end-->
+    <!--Text container start-->
+    <div>
+        When asked to identify a bird from a description, a language model may name a species with the right tail and throat colors but overlook the eye ring that distinguishes the correct species. <b>Why does a transformer learn to give a plausible answer long before it learns to give the correct one?</b> We study this form of <b>hallucination</b> through a hierarchical classification problem in which every input sequence contains a <i>signal</i> token identifying the coarse class, while only a fraction of the sequences contain a <i>nuance</i> token identifying the fine-grained label within that class. By analyzing the gradient flow dynamics of a shallow transformer, we show that learning the coarse class can itself delay fine-grained learning. Early in training, attention concentrates on the common signal, further reducing the contribution of the already rare nuance tokens to the gradient. We prove that, for sufficiently rare nuance tokens and small token noise, this interaction gives rise to a prolonged <b>hallucination plateau</b>. Even when the nuance token is present, the model assigns nearly all its probability mass to the correct coarse class but assigns the correct fine-grained label a probability close to that of random guessing within the class. We quantify how the duration of this plateau grows as nuance tokens become rarer. Experiments on our synthetic BirdText dataset exhibit similar <b>coarse-to-fine learning</b> in both classification and text generation.
+
+        <br>
+        <br>
+
+        <u>Related work</u>
+
+        <ul>
+          <li>{% bibliography -f papers --template project_cite -q @*[key=m2027iclr]* %}</li>
+        </ul>
+
+        <br>
+
+    </div>
+  <!--Text container end-->
+  </details>
+
+  <details open>
+  <summary>
     <i>Understanding Adversarial Robustness from an Implicit Bias Perspective</i>
   </summary>
     <br>

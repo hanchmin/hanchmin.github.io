@@ -676,6 +676,13 @@ footer.sticky-bottom {
         max-width: 200px;
       }
 
+      // Trim MaLoRA's vertical margins while keeping all four clusters visible.
+      img.preview[src*="XMMTMSV2026NeurIPS"] {
+        aspect-ratio: 13 / 10;
+        object-fit: cover;
+        object-position: center 53%;
+      }
+
       .abbr {
         height: 2rem;
         margin-bottom: 0.5rem;

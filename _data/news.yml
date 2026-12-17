@@ -1,4 +1,8 @@
 items:
+  - date: 2026-12-17
+    content: >
+      Our paper "Transformer Provably Hallucinates on Hierarchical Classification" is accepted to {ICLR 2027}!
+
   - date: 2026-10-21
     content: >
       Area Chair for ICLR/AISTATS/ICML 2027.
